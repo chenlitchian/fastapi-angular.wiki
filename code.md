@@ -108,3 +108,11 @@ app.add_route("/*",
 if __name__ == "__main__":
     uvicorn.run(app, host="0.0.0.0", port=8001)
 ```
+
+
+```
+[server]
+domain = localhost
+root_url = %(protocol)s://%(domain)s:%(http_port)s/grafana
+serve_from_sub_path = true
+```
